@@ -67,6 +67,7 @@ public class GameManager : MonoBehaviour
         UpdateGameState(GameState.Playing);
         ChooseLevlBugs();
         ChooseRandomBugs();
+
     }
 
     // Update is called once per frame
@@ -95,7 +96,7 @@ public class GameManager : MonoBehaviour
                 AudioManager.Singleton.PlayOneShotSFX(AudioManager.Singleton.clip_gameover);
                 OnGameOver?.Invoke();
                 LeaderboardManager.Singleton.SaveScore(numberofZombiesSurvived);
-                LeaderboardManager.Singleton.GetPlayerScore();
+               
                 break;
         }
     }

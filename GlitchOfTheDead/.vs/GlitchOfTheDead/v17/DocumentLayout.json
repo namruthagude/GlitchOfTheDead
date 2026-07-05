@@ -1,89 +1,93 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\New Games\\GlitchOfTheDead\\",
+  "WorkspaceRootPath": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|e:\\new games\\glitchofthedead\\assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|e:\\glitchofthedead\\glitchofthedead\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\singletons\\runtimedbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\runtimedbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\singletons\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\gameoverui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\gameoverui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\singletons\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\startui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\startui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|e:\\new games\\glitchofthedead\\assets\\scripts\\ui\\buttonclick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\buttonclick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\settingsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\settingsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\publisherspalsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\publisherspalsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\managers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\enemybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\New Games\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\leaderboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\leaderboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\menu ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\menu ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\leaderboardcell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\leaderboardcell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\hudui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\hudui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\managers\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|e:\\glitchofthedead\\glitchofthedead\\assets\\scripts\\managers\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\ui\\namepanelui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\settingsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\settingsui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\singletons\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\namepanelui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\namepanelui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\New Games\\GlitchOfTheDead\\assets\\scripts\\playerprefstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\enemybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\singletons\\runtimedbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\runtimedbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\singletons\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singletons\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\gameoverui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\gameoverui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\startui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\startui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\buttonclick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\buttonclick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\publisherspalsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\publisherspalsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\managers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\gameui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\GlitchOfTheDead\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\leaderboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\leaderboardui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\menu ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\menu ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\leaderboardcell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\leaderboardcell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\ui\\hudui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\hudui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|E:\\GlitchOfTheDead\\GlitchOfTheDead\\assets\\scripts\\playerprefstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{048A6905-B2E1-539D-D931-1708499666DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerprefstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -94,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -110,114 +114,157 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ButtonClick.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\ButtonClick.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\ButtonClick.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\ButtonClick.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI\\ButtonClick.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T16:00:34.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GameOverUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameOverUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\GameOverUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameOverUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI\\GameOverUI.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB4AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T07:25:39.302Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "SpawnManager.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\SpawnManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\SpawnManager.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\SpawnManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Managers\\SpawnManager.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAuwCUAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T13:31:28.344Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RuntimeDBManager.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAQwEQAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T13:28:02.288Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GameManager.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\GameManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameManager.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\GameManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameManager.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAuwFgAAAASAAAAAAAAAA==",
+              "Title": "Player.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T12:43:59.869Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "StartUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\StartUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\StartUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\StartUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI\\StartUI.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAAB8AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T18:17:38.73Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LeaderboardManager.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
-              "ViewState": "AgIAAG0AAAAAAAAAAAAAAHAAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T15:32:37.229Z",
+              "WhenOpened": "2025-10-28T02:46:15.849Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AudioManager.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\AudioManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\AudioManager.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\AudioManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Singletons\\AudioManager.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAAADoAAAAjAAAAAAAAAA==",
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\GameManager.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAkwI4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T14:11:34.125Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-12T12:43:59.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StartUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\StartUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\StartUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\StartUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\StartUI.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T18:17:38.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaderboardManager.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Singletons\\LeaderboardManager.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAGgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:32:37.229Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\AudioManager.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Singletons\\AudioManager.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:11:34.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnemyBehaviour.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\EnemyBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyBehaviour.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\EnemyBehaviour.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyBehaviour.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:12:29.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NamePanelUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\NamePanelUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\NamePanelUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\NamePanelUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\NamePanelUI.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T18:46:31.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettingsUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\SettingsUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\SettingsUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\SettingsUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\SettingsUI.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:41:30.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\SpawnManager.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\SpawnManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwB8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:31:28.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RuntimeDBManager.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Singletons\\RuntimeDBManager.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwEQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:28:02.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameOverUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameOverUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\GameOverUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameOverUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\GameOverUI.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T07:25:39.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ButtonClick.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\ButtonClick.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\ButtonClick.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\ButtonClick.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\ButtonClick.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T16:00:34.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "PublisherSpalsh.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\PublisherSpalsh.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\PublisherSpalsh.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PublisherSpalsh.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\PublisherSpalsh.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\PublisherSpalsh.cs",
               "RelativeToolTip": "Assets\\Scripts\\PublisherSpalsh.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -225,23 +272,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "SettingsUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\SettingsUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\SettingsUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\SettingsUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI\\SettingsUI.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCAAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:41:30.388Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "GameUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\GameUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\GameUI.cs",
               "RelativeToolTip": "Assets\\Scripts\\UI\\GameUI.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAUwBcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -249,23 +284,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EnemyBehaviour.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\EnemyBehaviour.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyBehaviour.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\EnemyBehaviour.cs",
-              "RelativeToolTip": "Assets\\Scripts\\EnemyBehaviour.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAcwCMAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T13:12:29.201Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "CameraController.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\CameraController.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\CameraController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\CameraController.cs",
               "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAmwBIAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -273,11 +296,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "PlayerController.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\PlayerController.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\PlayerController.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\PlayerController.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\Managers\\PlayerController.cs",
               "RelativeToolTip": "Assets\\Scripts\\Managers\\PlayerController.cs",
               "ViewState": "AgIAAFUAAAAAAAAAAAAAwGMAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -285,11 +308,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "HUDUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\HUDUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\HUDUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\HUDUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\HUDUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\HUDUI.cs",
               "RelativeToolTip": "Assets\\Scripts\\UI\\HUDUI.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAuwBAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -297,11 +320,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "Menu UI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\Menu UI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\Menu UI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\Menu UI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\Menu UI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\Menu UI.cs",
               "RelativeToolTip": "Assets\\Scripts\\UI\\Menu UI.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAAAEMAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -309,24 +332,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "ResponseHandler.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
               "RelativeToolTip": "Library\\PackageCache\\com.unity.services.leaderboards@2.3.0\\Runtime\\com.unity.services.leaderboards.internal\\Http\\ResponseHandler.cs",
               "ViewState": "AgIAAGAAAAAAAAAAAAAiwG8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T17:54:21.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-13T17:54:21.754Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "LeaderboardUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardUI.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\LeaderboardUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardUI.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardUI.cs",
               "RelativeToolTip": "Assets\\Scripts\\UI\\LeaderboardUI.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAuwCwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -334,11 +356,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "LeaderboardCell.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardCell.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardCell.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\LeaderboardCell.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardCell.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\UI\\LeaderboardCell.cs",
               "RelativeToolTip": "Assets\\Scripts\\UI\\LeaderboardCell.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAqwCsAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -346,23 +368,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "NamePanelUI.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\NamePanelUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\NamePanelUI.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\UI\\NamePanelUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI\\NamePanelUI.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T18:46:31.791Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "PlayerPrefStrings.cs",
-              "DocumentMoniker": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\PlayerPrefStrings.cs",
+              "DocumentMoniker": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\PlayerPrefStrings.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerPrefStrings.cs",
-              "ToolTip": "E:\\New Games\\GlitchOfTheDead\\Assets\\Scripts\\PlayerPrefStrings.cs",
+              "ToolTip": "E:\\GlitchOfTheDead\\GlitchOfTheDead\\Assets\\Scripts\\PlayerPrefStrings.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerPrefStrings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

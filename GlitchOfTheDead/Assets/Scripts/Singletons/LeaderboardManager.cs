@@ -102,6 +102,7 @@ public class LeaderboardManager : MonoBehaviour
         {
             Debug.LogException(ex);
         }
+        GetPlayerScore();
     }
 
     public async void GetTop10Scores()
@@ -134,36 +135,43 @@ public class LeaderboardManager : MonoBehaviour
         {
             Debug.LogError("Exception" + ex.Message);
         }
+
+       // GetPlayerScore();
     }
 
     public async void GetPlayerScore()
     {
-        var response = await LeaderboardsService.Instance.GetPlayerScoreAsync(LeaderboardName);
-        if (response != null)
+        try
         {
-            string playerName;
-            if (response.Metadata == null)
+            var response = await LeaderboardsService.Instance.GetPlayerScoreAsync(LeaderboardName);
+            if (response != null)
             {
-                playerName = RuntimeDBManager.Singleton.PlayerName;
-            }
-            else
-            {
-                Debug.Log(response.Metadata);
-                Debug.Log(response.PlayerId);
-                Dictionary<string, object> dict = JsonConvert.DeserializeObject<Dictionary<string, object>>(response.Metadata);
-                playerName = dict["PlayerName"].ToString();
-            }
-           
-            playerName += " (You)";
+                string playerName;
+                if (response.Metadata == null)
+                {
+                    playerName = RuntimeDBManager.Singleton.PlayerName;
+                }
+                else
+                {
+                    Debug.Log(response.Metadata);
+                    Debug.Log(response.PlayerId);
+                    Dictionary<string, object> dict = JsonConvert.DeserializeObject<Dictionary<string, object>>(response.Metadata);
+                    playerName = dict["PlayerName"].ToString();
+                }
 
-            LeaderboardUI.UpdatePlayerScore(response.Rank+1, playerName,(int) response.Score);
-            Debug.Log("Updated playerscore");
+                playerName += " (You)";
+
+                LeaderboardUI.UpdatePlayerScore(response.Rank + 1, playerName, (int)response.Score);
+                Debug.Log("Updated playerscore");
+            }
         }
-        else
+        catch (Exception ex)
         {
             SaveScore(0);
-            GetPlayerScore();
+            
         }
+        
+       
         GetTop10Scores();
     }
 }

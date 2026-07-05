@@ -12,8 +12,8 @@ public class SettingsUI : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        slider_music.value = 0f;
-        slider_sound.value = 0f;
+        slider_music.value = 1f;
+        slider_sound.value = 1f;
         slider_music.onValueChanged.AddListener(MusicValueChanged);
         slider_sound.onValueChanged.AddListener(SoundValueChanged);
     }

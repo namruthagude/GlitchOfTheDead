@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -33,7 +34,11 @@ public class EnemyBehaviour : MonoBehaviour
 
     private void Game_OnGameOver()
     {
-        Destroy(this.gameObject);
+        if (!this.IsDestroyed())
+        {
+            Destroy(this.gameObject);
+        }
+        
     }
 
     private void Game_OnResettingRandomBugs()

@@ -29,5 +29,6 @@ public class NamePanelUI : MonoBehaviour
     {
         RuntimeDBManager.Singleton.UpdateUserName(input_name.text);
         MenuUI.Instance.HideNamePanel();
+        LeaderboardManager.Singleton.SaveScore(0);
     }
 }
